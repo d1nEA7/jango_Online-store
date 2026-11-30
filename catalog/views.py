@@ -1,6 +1,3 @@
-from itertools import product
-from urllib import request
-
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin, UserPassesTestMixin
 from django.http import HttpResponseForbidden, HttpResponseRedirect
 from django.shortcuts import render, get_object_or_404, redirect
@@ -18,6 +15,11 @@ from catalog.models import Product, Category
 
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.views.generic.edit import CreateView, UpdateView
+
+
+from django.utils.decorators import method_decorator
+from django.views.decorators.cache import cache_page
+
 
 # ========================category====================================================================
 
@@ -55,6 +57,22 @@ class CategoryListView(ListView):
     template_name = "catalog/category_list.html"
     context_object_name = "categories"
 
+from catalog.services import get_products_from_cache, get_products_by_category
+
+class CategoryProductsView(ListView):
+    model = Product
+    template_name = "catalog/category_products.html"
+    context_object_name = "products"
+
+    def get_queryset(self):
+        category_id = self.kwargs.get('pk')
+        return get_products_by_category(category_id)
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['category'] = get_object_or_404(Category, pk=self.kwargs.get('pk'))
+        return context
+
 class OwnerOrModeratorMixin(UserPassesTestMixin):
     def test_func(self):
         product = self.get_object()
@@ -73,7 +91,7 @@ class ProductCreateView(LoginRequiredMixin, CreateView):
         form.instance.owner = self.request.user
         return super().form_valid(form)
 
-
+@method_decorator(cache_page(60 * 15), name='dispatch') # кэш на 15 минут
 class ProductDetailView(DetailView):
     model = Product
     template_name = "catalog/product_detail.html"
@@ -102,6 +120,9 @@ class ProductListView(ListView):
     model = Product
     template_name = "catalog/product_list.html"
     context_object_name = "products"
+
+    def get_queryset(self):
+        return get_products_from_cache()
 #===================================================================================================================
 
 # Create your views here.

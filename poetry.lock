@@ -19,6 +19,11 @@ typing_extensions = {version = ">=4.16.0", markers = "python_version < \"3.15\""
 [package.extras]
 trio = ["trio (>=0.32.0)"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "asgiref"
 version = "3.13.0"
@@ -34,6 +39,11 @@ files = [
 [package.extras]
 mypy = ["mypy (>=1.14.0)"]
 tests = ["packaging", "pytest", "pytest-asyncio"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "black"
@@ -86,12 +96,17 @@ d = ["aiohttp (>=3.10)"]
 jupyter = ["ipython (>=7.8.0)", "tokenize-rt (>=3.2.0)"]
 uvloop = ["uvloop (>=0.15.2) ; sys_platform != \"win32\"", "winloop (>=0.5.0) ; sys_platform == \"win32\""]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "build"
 version = "1.6.1"
 description = "A simple, correct Python build frontend"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">= 3.10"
 groups = ["main"]
 files = [
     {file = "build-1.6.1-py3-none-any.whl", hash = "sha256:ecd351a4be9d35a9eaaba244a7687143c9c7d4aea6ac964e7e7ddab20cbcf4e7"},
@@ -107,6 +122,11 @@ pyproject_hooks = "*"
 keyring = ["keyring"]
 uv = ["uv (>=0.1.18)"]
 virtualenv = ["virtualenv (>=20.36.1)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "cachecontrol"
@@ -130,6 +150,11 @@ dev = ["cachecontrol[filecache,redis]", "cheroot (>=11.1.2)", "cherrypy", "codes
 filecache = ["filelock (>=3.8.0)"]
 redis = ["redis (>=2.10.5)"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "certifi"
 version = "2026.10.19"
@@ -141,6 +166,11 @@ files = [
     {file = "certifi-2026.10.19-py3-none-any.whl", hash = "sha256:42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b"},
     {file = "certifi-2026.10.19.tar.gz", hash = "sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "cffi"
@@ -255,6 +285,11 @@ files = [
 
 [package.dependencies]
 pycparser = {version = "*", markers = "implementation_name != \"PyPy\""}
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "charset-normalizer"
@@ -438,6 +473,11 @@ files = [
     {file = "charset_normalizer-3.5.2.tar.gz", hash = "sha256:39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "cleo"
 version = "2.1.0"
@@ -454,6 +494,11 @@ files = [
 crashtest = ">=0.4.1,<0.5.0"
 rapidfuzz = ">=3.0.0,<4.0.0"
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "click"
 version = "8.5.0"
@@ -465,6 +510,11 @@ files = [
     {file = "click-8.5.0-py3-none-any.whl", hash = "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"},
     {file = "click-8.5.0.tar.gz", hash = "sha256:ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "colorama"
@@ -479,6 +529,11 @@ files = [
     {file = "colorama-0.4.6.tar.gz", hash = "sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "crashtest"
 version = "0.4.1"
@@ -491,12 +546,17 @@ files = [
     {file = "crashtest-0.4.1.tar.gz", hash = "sha256:80d7b1f316ebfbd429f648076d6275c877ba30ba48979de4191714a75266f0ce"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "cryptography"
 version = "50.0.2"
 description = "cryptography is a package which provides cryptographic recipes and primitives to Python developers."
 optional = false
-python-versions = "!=3.9.0,!=3.9.1,>=3.9"
+python-versions = ">=3.9, !=3.9.0, !=3.9.1"
 groups = ["main"]
 markers = "sys_platform == \"linux\""
 files = [
@@ -567,6 +627,11 @@ cffi = {version = ">=2.0.0", markers = "platform_python_implementation != \"PyPy
 [package.extras]
 ssh = ["bcrypt (>=3.1.5)"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "distlib"
 version = "0.4.4"
@@ -578,6 +643,11 @@ files = [
     {file = "distlib-0.4.4-py2.py3-none-any.whl", hash = "sha256:cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638"},
     {file = "distlib-0.4.4.tar.gz", hash = "sha256:ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "django"
@@ -599,6 +669,11 @@ tzdata = {version = "*", markers = "sys_platform == \"win32\""}
 [package.extras]
 argon2 = ["argon2-cffi (>=19.1.0)"]
 bcrypt = ["bcrypt"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "dulwich"
@@ -683,6 +758,11 @@ patiencediff = ["patiencediff"]
 pgp = ["gpg"]
 range-diff = ["munkres"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "fastjsonschema"
 version = "2.22.2"
@@ -698,6 +778,11 @@ files = [
 [package.extras]
 devel = ["colorama", "json-spec", "jsonschema", "pylint", "pytest", "pytest-benchmark", "pytest-cache", "validictory"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "filelock"
 version = "4.2.4"
@@ -709,6 +794,11 @@ files = [
     {file = "filelock-4.2.4-py3-none-any.whl", hash = "sha256:301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e"},
     {file = "filelock-4.2.4.tar.gz", hash = "sha256:c6d8663535e1650ee430507b4ffbac7b464dd64b7647ea0112a9f406499d163d"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "findpython"
@@ -726,6 +816,11 @@ files = [
 packaging = ">=20"
 platformdirs = ">=4.3.6"
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "h11"
 version = "0.16.0"
@@ -737,6 +832,11 @@ files = [
     {file = "h11-0.16.0-py3-none-any.whl", hash = "sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"},
     {file = "h11-0.16.0.tar.gz", hash = "sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "httpcore"
@@ -759,6 +859,11 @@ asyncio = ["anyio (>=4.0,<5.0)"]
 http2 = ["h2 (>=3,<5)"]
 socks = ["socksio (==1.*)"]
 trio = ["trio (>=0.22.0,<1.0)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "httpx"
@@ -785,6 +890,11 @@ http2 = ["h2 (>=3,<5)"]
 socks = ["socksio (==1.*)"]
 zstd = ["zstandard (>=0.18.0)"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "idna"
 version = "3.20"
@@ -800,6 +910,11 @@ files = [
 [package.extras]
 all = ["coverage (>=7.10.0)", "hypothesis (>=6.141.1)", "mypy (>=1.11.2)", "pytest (>=8.3.2)", "ruff (>=0.16.0)", "ty (>=0.0.37)"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "installer"
 version = "1.1.0"
@@ -811,6 +926,11 @@ files = [
     {file = "installer-1.1.0-py3-none-any.whl", hash = "sha256:f55f5728ff61d3dd54dbc5a397cf3f7307cb64b180c20b72afbebf01c9e2c8a0"},
     {file = "installer-1.1.0.tar.gz", hash = "sha256:5adc0c01ce62d809989e246987cd68944fe5df8af562d0358f65b2ab15cb5de7"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "isort"
@@ -865,6 +985,11 @@ mypy-extensions = ">=1.1.0"
 [package.extras]
 colors = ["colorama"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "jaraco-classes"
 version = "3.4.0"
@@ -883,6 +1008,11 @@ more-itertools = "*"
 [package.extras]
 docs = ["furo", "jaraco.packaging (>=9.3)", "jaraco.tidelift (>=1.4)", "rst.linker (>=1.9)", "sphinx (>=3.5)", "sphinx-lint"]
 testing = ["pytest (>=6)", "pytest-checkdocs (>=2.4)", "pytest-cov", "pytest-enabler (>=2.2)", "pytest-mypy", "pytest-ruff (>=0.2.1)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "jaraco-context"
@@ -903,6 +1033,11 @@ doc = ["furo", "jaraco.packaging (>=9.3)", "jaraco.tidelift (>=1.4)", "rst.linke
 enabler = ["pytest-enabler (>=3.4)"]
 test = ["jaraco.test (>=5.6.0)", "portend", "pytest (>=6,!=8.1.*)"]
 type = ["pytest-mypy (>=1.0.1) ; platform_python_implementation != \"PyPy\""]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "jaraco-functools"
@@ -927,6 +1062,11 @@ enabler = ["pytest-enabler (>=3.4)"]
 test = ["jaraco.classes", "pytest (>=6,!=8.1.*)"]
 type = ["pytest-mypy (>=1.0.1) ; platform_python_implementation != \"PyPy\""]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "jeepney"
 version = "0.9.0"
@@ -943,6 +1083,11 @@ files = [
 [package.extras]
 test = ["async-timeout ; python_version < \"3.11\"", "pytest", "pytest-asyncio (>=0.17)", "pytest-trio", "testpath", "trio"]
 trio = ["trio"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "keyring"
@@ -973,6 +1118,11 @@ enabler = ["pytest-enabler (>=3.4)"]
 test = ["pyfakefs", "pytest (>=6,!=8.1.*)"]
 type = ["pygobject-stubs", "pytest-mypy (>=1.0.1)", "shtab", "types-pywin32"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "more-itertools"
 version = "11.2.1"
@@ -984,6 +1134,11 @@ files = [
     {file = "more_itertools-11.2.1-py3-none-any.whl", hash = "sha256:35a7377edd1dd6608dcb2cdf534ded55ea32d49448875ad042cd3f879fb1ded0"},
     {file = "more_itertools-11.2.1.tar.gz", hash = "sha256:cbf08fd0af284dc69718b9b76a8e6203df624d70209ea511e4219d350c856f63"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "msgpack"
@@ -1086,6 +1241,11 @@ files = [
     {file = "msgpack-1.2.3.tar.gz", hash = "sha256:32edb81a2b5eb7cd7c9d941b2bfbbb082fd2cd09e0e725930316af6b708db186"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "mypy-extensions"
 version = "1.1.0"
@@ -1098,6 +1258,11 @@ files = [
     {file = "mypy_extensions-1.1.0.tar.gz", hash = "sha256:52e68efc3284861e772bbcd66823fde5ae21fd2fdb51c62a211403730b916558"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "packaging"
 version = "26.3"
@@ -1109,6 +1274,11 @@ files = [
     {file = "packaging-26.3-py3-none-any.whl", hash = "sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"},
     {file = "packaging-26.3.tar.gz", hash = "sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "path"
@@ -1130,6 +1300,11 @@ enabler = ["pytest-enabler (>=2.2)"]
 test = ["appdirs", "more_itertools", "packaging", "pygments", "pytest (>=6,!=8.1.*)", "pywin32 ; platform_system == \"Windows\" and python_version < \"3.12\"", "types-pywin32"]
 type = ["pytest-mypy"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "pathspec"
 version = "1.1.1"
@@ -1146,6 +1321,11 @@ files = [
 hyperscan = ["hyperscan (>=0.7)"]
 optional = ["typing-extensions (>=4)"]
 re2 = ["google-re2 (>=1.1)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "pbs-installer"
@@ -1166,6 +1346,11 @@ httpx = {version = ">=0.27.0,<1", optional = true, markers = "extra == \"downloa
 all = ["pbs-installer[download,install]"]
 download = ["httpx (>=0.27.0,<1)"]
 install = ["backports.zstd (>=1.0.0) ; python_version < \"3.14\""]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "pillow"
@@ -1268,6 +1453,11 @@ test-arrow = ["arro3-compute", "arro3-core", "nanoarrow", "pyarrow"]
 tests = ["coverage (>=7.4.2)", "defusedxml", "markdown2", "olefile", "packaging", "psutil ; sys_platform == \"linux\" or sys_platform == \"darwin\"", "pytest", "pytest-cov", "pytest-timeout", "pytest-xdist", "setuptools", "trove-classifiers (>=2024.10.12)"]
 xmp = ["defusedxml"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "pkginfo"
 version = "1.13.3"
@@ -1283,6 +1473,11 @@ files = [
 [package.extras]
 testing = ["pytest", "pytest-cov", "wheel"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "platformdirs"
 version = "4.13.5"
@@ -1295,12 +1490,17 @@ files = [
     {file = "platformdirs-4.13.5.tar.gz", hash = "sha256:05831adf87d392760f4b5c3a0a95579ab5a10b18b9b9bd43680dcb47544788a0"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "poetry"
 version = "2.5.1"
 description = "Python dependency management and packaging made easy."
 optional = false
-python-versions = "<4.0,>=3.10"
+python-versions = ">=3.10,<4.0"
 groups = ["main"]
 files = [
     {file = "poetry-2.5.1-py3-none-any.whl", hash = "sha256:3f7910abc667ce0c33a67e306baf017acdec1c8eeec4aa64d176e530d8338a61"},
@@ -1330,17 +1530,27 @@ trove-classifiers = ">=2022.5.19"
 virtualenv = ">=20.26.6"
 xattr = {version = ">=1.0.0,<2.0.0", markers = "sys_platform == \"darwin\""}
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "poetry-core"
 version = "2.5.0"
 description = "Poetry PEP 517 Build Backend"
 optional = false
-python-versions = "<4.0,>=3.10"
+python-versions = ">=3.10, <4.0"
 groups = ["main"]
 files = [
     {file = "poetry_core-2.5.0-py3-none-any.whl", hash = "sha256:98ee465b66f7e14bb9fbe68fb5e00d0cff184f036993ec94610ae4b5612f3add"},
     {file = "poetry_core-2.5.0.tar.gz", hash = "sha256:81d04c9253b19d0604718268d781867c8f7b2128e5b25bbf1e84141eec6b89c4"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "psycopg"
@@ -1365,6 +1575,11 @@ dev = ["ast-comments (>=1.1.2)", "black (>=26.1.0)", "codespell (>=2.2)", "cytho
 docs = ["Sphinx (>=9.1)", "furo (==2025.12.19)", "sphinx-autobuild (>=2025.8.25)", "sphinx-autodoc-typehints (>=3.10.2)"]
 pool = ["psycopg-pool"]
 test = ["anyio (>=4.0)", "mypy (>=2.1.0) ; implementation_name != \"pypy\"", "pproxy (>=2.7)", "pytest (>=6.2.5)", "pytest-cov (>=3.0)", "pytest-randomly (>=3.5)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "psycopg-binary"
@@ -1443,6 +1658,11 @@ files = [
     {file = "psycopg_binary-3.3.6-cp315-cp315-win_amd64.whl", hash = "sha256:2f122603f36050937982abf9668d8bc4769a79f7c93a65013b1c49f1cab7b56b"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "pycparser"
 version = "3.11"
@@ -1456,6 +1676,11 @@ files = [
     {file = "pycparser-3.11.tar.gz", hash = "sha256:d875f09c3507d00e1aba0eecc6dcadc1352f30fff09dc6bff2f1c2935e97c2bc"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "pyproject-hooks"
 version = "1.3.3"
@@ -1467,6 +1692,11 @@ files = [
     {file = "pyproject_hooks-1.3.3-py3-none-any.whl", hash = "sha256:5fc53fdac9f7bd63fbcdc868fb5f90b4784d78a53a3d3388cd738b807441a20b"},
     {file = "pyproject_hooks-1.3.3.tar.gz", hash = "sha256:defda19b854fa0d3bd4f76ea4ddcba8abd7dcfcdd585a6690ade050744fc5f43"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "python-discovery"
@@ -1483,6 +1713,11 @@ files = [
 [package.dependencies]
 filelock = ">=3.16.1"
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "python-dotenv"
 version = "1.2.4"
@@ -1497,6 +1732,11 @@ files = [
 
 [package.extras]
 cli = ["click (>=5.0)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "pytokens"
@@ -1553,6 +1793,11 @@ files = [
 [package.extras]
 dev = ["black", "build", "mypy", "pytest", "pytest-cov", "setuptools", "tox", "twine", "wheel"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "pywin32-ctypes"
 version = "0.2.3"
@@ -1565,6 +1810,11 @@ files = [
     {file = "pywin32-ctypes-0.2.3.tar.gz", hash = "sha256:d162dc04946d704503b2edc4d55f3dba5c1d539ead017afa00142c38b9885755"},
     {file = "pywin32_ctypes-0.2.3-py3-none-any.whl", hash = "sha256:8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "rapidfuzz"
@@ -1682,6 +1932,36 @@ files = [
 [package.extras]
 all = ["numpy"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
+[[package]]
+name = "redis"
+version = "8.2.0"
+description = "Python client for Redis database and key-value store"
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "redis-8.2.0-py3-none-any.whl", hash = "sha256:4ff649f10fae5e7e97798fb2a84e84a0a66e98310d75cad2b5a572ce0f9f15a7"},
+    {file = "redis-8.2.0.tar.gz", hash = "sha256:58b1493d83ba8f0e3ffe6bd781194ca5c01c91267ae03d29c1087b0b3c7d79c9"},
+]
+
+[package.extras]
+circuit-breaker = ["pybreaker (>=1.4.0)"]
+hiredis = ["hiredis (>=3.2.0)"]
+jwt = ["pyjwt (>=2.15.1)"]
+ocsp = ["cryptography (>=41.0.0)", "pyopenssl (>=23.2.0)", "requests (>=2.31.0)"]
+otel = ["opentelemetry-api (>=1.39.1)", "opentelemetry-exporter-otlp-proto-http (>=1.39.1)", "opentelemetry-sdk (>=1.39.1)"]
+xxhash = ["xxhash (>=3.6.0,<3.7.0)"]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "requests"
 version = "2.34.2"
@@ -1704,6 +1984,11 @@ urllib3 = ">=1.26,<3"
 socks = ["PySocks (>=1.5.6,!=1.5.7)"]
 use-chardet-on-py3 = ["chardet (>=3.0.2,<8)"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "requests-toolbelt"
 version = "1.0.0"
@@ -1718,6 +2003,11 @@ files = [
 
 [package.dependencies]
 requests = ">=2.0.1,<3.0.0"
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "secretstorage"
@@ -1736,6 +2026,11 @@ files = [
 cryptography = ">=2.0"
 jeepney = ">=0.6"
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "shellingham"
 version = "1.5.4"
@@ -1747,6 +2042,11 @@ files = [
     {file = "shellingham-1.5.4-py2.py3-none-any.whl", hash = "sha256:7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686"},
     {file = "shellingham-1.5.4.tar.gz", hash = "sha256:8dbca0739d487e5bd35ab3ca4b36e11c4078f3a234bfce294b0a0291363404de"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "sqlparse"
@@ -1764,6 +2064,11 @@ files = [
 dev = ["build"]
 doc = ["furo", "sphinx"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "tomlkit"
 version = "0.15.2"
@@ -1776,6 +2081,11 @@ files = [
     {file = "tomlkit-0.15.2.tar.gz", hash = "sha256:83e32755ba1d20d9340bd069ee97e9f6232ba2346b63ffcba425de01f7e327a6"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "trove-classifiers"
 version = "2026.9.21.13"
@@ -1787,6 +2097,11 @@ files = [
     {file = "trove_classifiers-2026.9.21.13-py3-none-any.whl", hash = "sha256:8b1ff4f9c191b1040b71c37f1e445ab99732911e3cd91de52838453a854d7a17"},
     {file = "trove_classifiers-2026.9.21.13.tar.gz", hash = "sha256:0a9ebc8d4e2f3e8a22848c5258033035bec17a3012ac3fea16dbaa764489eb71"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "typing-extensions"
@@ -1801,6 +2116,11 @@ files = [
     {file = "typing_extensions-4.16.0.tar.gz", hash = "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5"},
 ]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "tzdata"
 version = "2026.5"
@@ -1813,6 +2133,11 @@ files = [
     {file = "tzdata-2026.5-py2.py3-none-any.whl", hash = "sha256:b683bd1b6659ddcd810ff02ad09ba821d4bf1065072805063eb35c49617905ac"},
     {file = "tzdata-2026.5.tar.gz", hash = "sha256:8cc73c0a0bfca7dbfa59235d60b2eff82231dee33f53d206db1acd9173cfc0a7"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "urllib3"
@@ -1832,6 +2157,11 @@ h2 = ["h2 (>=4,<5)"]
 socks = ["pysocks (>=1.5.6,!=1.5.7,<2.0)"]
 zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [[package]]
 name = "virtualenv"
 version = "21.14.11"
@@ -1850,6 +2180,11 @@ filelock = {version = ">=3.24.2,<5", markers = "python_version >= \"3.10\""}
 packaging = ">=26.3"
 platformdirs = ">=4.4,<5"
 python-discovery = ">=1.6.1"
+
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
 
 [[package]]
 name = "xattr"
@@ -1918,7 +2253,12 @@ cffi = ">=1.16.0"
 [package.extras]
 test = ["pytest"]
 
+[package.source]
+type = "legacy"
+url = "https://pypi-mirror.gitverse.ru/simple"
+reference = "gitverse"
+
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14"
-content-hash = "236c8d2622426ecfe226a7073832233c8282f3a73293190c5187783bd04050b6"
+content-hash = "553f1502b3aea29908af49276e97226c48581d91c9e1d259d854d3224a65fbf0"
